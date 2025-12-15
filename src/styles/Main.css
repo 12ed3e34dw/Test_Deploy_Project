@@ -1,0 +1,96 @@
+/* Контейнер страницы поверх фона */
+.container {
+    display: grid;
+    gap: 20px;
+    z-index: 10; /* выше фона */
+    position: relative; /* чтобы z-index работал */
+}
+
+.cont_1
+{
+    background-color: rgba(230, 234, 240, 0.04); /* прозрачный светлый фон */
+    backdrop-filter: blur(15px); /* размытие фона за элементом */
+    -webkit-backdrop-filter: blur(15px); /* для Safari */
+
+    padding: 20px;
+    margin-left: 10%;
+    margin-top: 5%;
+    border-radius: 10px;
+
+    /* Дополнительная тень для объема */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    width: 30%;
+    /* Высота */
+    height: 300px;
+
+    /* Для плавного перехода при наведении или адаптации */
+    transition: all 0.3s ease;
+}
+.cont_2
+{
+    background-color: rgba(230, 234, 240, 0.04); /* прозрачный светлый фон */
+    backdrop-filter: blur(15px); /* размытие фона за элементом */
+    -webkit-backdrop-filter: blur(15px); /* для Safari */
+    padding: 20px;
+    margin-left: 10%;
+    margin-top: 5%;
+    border-radius: 10px;
+    /* Дополнительная тень для объема */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    /* Высота */
+    width: 30%;
+    height: 300px;
+    /* Для плавного перехода при наведении или адаптации */
+    transition: all 0.3s ease;
+}
+
+.cont_3
+{
+    /* Прозрачный фон с размытием */
+    background-color: rgba(230, 234, 240, 0.04); /* прозрачный светлый фон */
+    backdrop-filter: blur(15px); /* размытие фона за элементом */
+    -webkit-backdrop-filter: blur(15px); /* для Safari */
+
+    padding: 20px;
+    margin-left: 10%;
+    margin-top: 5%;
+    border-radius: 10px;
+
+    /* Дополнительная тень для объема */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    width: 30%;
+    /* Высота */
+    height: 300px;
+
+    /* Для плавного перехода при наведении или адаптации */
+    transition: all 0.3s ease;
+}
+
+/* Заголовок пользователя */
+.txt_user_name {
+    background-color: transparent; /* фон убран, чтобы не закрывал фон */
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Адаптивная сетка */
+@media (max-width:480px) {
+    .container {
+        grid-template-columns: 3fr;
+    }
+}
+
+@media (min-width:768px) and (max-width:991px) {
+    .container {
+        grid-template-columns: 1fr 1fr 1fr;
+        margin-left: 5%;
+    }
+}
+
+@media (min-width:992px) and (max-width:1199px) {
+    .container {
+        grid-template-columns: 1fr 1fr 1fr;
+        margin-left: 4.5%;
+        margin-top: 3%;
+    }
+}
